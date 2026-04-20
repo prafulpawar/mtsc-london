@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap');
+
+/* This loads Tailwind v4 */
+@import "tailwindcss";
+
+/* This is the Tailwind v4 way to add your custom branding */
+@theme {
+  --font-nunito: "Nunito", sans-serif;
+  
+  --color-navy: #2d3580;
+  --color-navy-dark: #1c2e6b;
+  --color-coral: #e05a2b;
+  --color-coral-light: #f07040;
+  --color-coral-pale: #fdf0eb;
+  --color-warm-gray: #f7f4f1;
+  --color-teal: #2db5b5;
+  --color-teal-light: #e0f4f4;
+  --color-text-mid: #666666;
+
+  --shadow-warm: 0 6px 20px rgba(224,90,43,.35);
+  --shadow-card: 0 4px 20px rgba(0,0,0,.04);
+  --shadow-card-hover: 0 10px 30px rgba(45,53,128,.08);
+}
+
+/* Base styling */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-warm-gray);
+    color: var(--color-navy);
+    font-family: var(--font-nunito);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
